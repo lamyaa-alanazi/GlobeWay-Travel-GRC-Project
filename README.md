@@ -5,7 +5,7 @@ A Governance, Risk & Compliance (GRC) program for **GlobeWay Travel**, a fiction
 **Authors:** Lamyaa Al-Anazi & Reem Al-Harbi
 **Supervisor:** Eng. Adham Ramzy
 
-📄 **Full report:** [PDF](docs/GlobeWay-Travel-GRC-Project.pdf) · [Word](docs/GlobeWay-Travel-GRC-Project.docx)
+📄 **Full report:** [GlobeWay Travel Project - Lamyaa Alanazi.pdf](GlobeWay%20Travel%20Project%20-%20Lamyaa%20Alanazi.pdf)
 
 ---
 
@@ -53,17 +53,17 @@ All ten risks are treated with **Mitigate**; residual scores after controls rang
 
 ## Target secure architecture
 
-![Target Secure Architecture](diagrams/target-secure-architecture.png)
+![Target Secure Architecture](target-secure-architecture.png)
 
 Zones: External · DMZ (WAF + API gateway) · Application · PCI-DSS Payment (isolated) · Database (encrypted) · Management (SIEM, AD, EDR) · User (VPN + MFA)
 
-![Segmentation Rules Matrix](diagrams/segmentation-rules-matrix.png)
+![Segmentation Rules Matrix](segmentation-rules-matrix.png)
 
 ## Governance
 
 | Policy hierarchy | Governance structure |
 |---|---|
-| ![Policy Hierarchy](diagrams/policy-hierarchy.png) | ![Governance Structure](diagrams/governance-structure.png) |
+| ![Policy Hierarchy](policy-hierarchy.png) | ![Governance Structure](governance-structure.png) |
 
 ## Frameworks & standards
 
@@ -77,15 +77,11 @@ Zones: External · DMZ (WAF + API gateway) · Application · PCI-DSS Payment (is
 ```
 GlobeWay-Travel-GRC-Project/
 ├── README.md
-├── docs/
-│   ├── GlobeWay-Travel-GRC-Project.pdf
-│   └── GlobeWay-Travel-GRC-Project.docx
-└── diagrams/
-    ├── cover.png
-    ├── target-secure-architecture.png
-    ├── segmentation-rules-matrix.png
-    ├── policy-hierarchy.png
-    └── governance-structure.png
+├── GlobeWay Travel Project - Lamyaa Alanazi.pdf
+├── target-secure-architecture.png
+├── segmentation-rules-matrix.png
+├── policy-hierarchy.png
+└── governance-structure.png
 ```
 
 ---
